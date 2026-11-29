@@ -32,7 +32,7 @@ Paisabazaar Credit Score Classification Dataset: 100,000 records, 12,500 custome
 ## Links
 - Tableau Public: <https://public.tableau.com/app/profile/somanagouda.veeranagouda.police.patil/viz/TransformingEDAstoDashboardsPaisabazaar_com/1_CreditScoreOverview2>
 - Video walkthrough: <paste your link>
-- EDA notebook: [Notebooks/Capstone_Project_2_EDA_Paisabazaar.ipynb](Notebooks/Capstone_Project_2_EDA_Paisabazaar.ipynb)
+- EDA notebook: [notebooks/Capstone_Project_2_EDA_Paisabazaar.ipynb](notebooks/Capstone_Project_2_EDA_Paisabazaar.ipynb)
 - Dataset: [data/dataset.csv](data/dataset.csv)
 ## Tools
 Python (pandas, matplotlib, seaborn), Tableau Public

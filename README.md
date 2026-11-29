@@ -11,7 +11,7 @@ Paisabazaar Credit Score Classification Dataset: 100,000 records, 12,500 custome
 ## Dashboard pages
 
 ### 1. Credit Score Overview
-![Overview](dashboards/1_Credit_Score_verview.png)
+![Overview](dashboards/1_Credit_Score_Overview.png)
 
 ### 2. Customer Financial Analysis
 ![Financial Analysis](dashboards/2_Customer_Financial_Analysis.png)

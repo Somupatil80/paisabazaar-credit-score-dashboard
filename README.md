@@ -23,6 +23,8 @@ Paisabazaar Credit Score Classification Dataset: 100,000 records, 12,500 custome
 ## Links
 - Tableau Public: <https://public.tableau.com:9443/views/TransformingEDAstoDashboardsPaisabazaar_com/1_CreditScoreOverview2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link>
 - <https://public.tableau.com:9443/views/TransformingEDAstoDashboardsPaisabazaar_com/2_CustomerFinancialAnalysis2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link>
+- <https://public.tableau.com:9443/views/TransformingEDAstoDashboardsPaisabazaar_com/3_CreditandDebtAnalysis2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link>
+- <https://public.tableau.com:9443/views/TransformingEDAstoDashboardsPaisabazaar_com/4_PaymentandRepaymentBehaviour2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link>
 - Video walkthrough: <paste your link>
 - EDA notebook: notebooks/Capstone_Project_2_EDA_Paisabazaar.ipynb
 

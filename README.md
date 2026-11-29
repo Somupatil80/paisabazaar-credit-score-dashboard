@@ -30,7 +30,7 @@ Paisabazaar Credit Score Classification Dataset: 100,000 records, 12,500 custome
 - Occupation barely matters: every group is 26-31% Poor.
 
 ## Links
-- Tableau Public: <https://public.tableau.com/app/profile/somanagouda.veeranagouda.police.patil/viz/TransformingEDAstoDashboardsPaisabazaar_com/1_CreditScoreOverview2>
+- Tableau Public: Live dashboard (4 pages, interactive)<https://public.tableau.com/app/profile/somanagouda.veeranagouda.police.patil/viz/TransformingEDAstoDashboardsPaisabazaar_com/1_CreditScoreOverview2>
 - Video walkthrough: <paste your link>
 - EDA notebook: [notebooks/Capstone_Project_2_EDA_Paisabazaar.ipynb](notebooks/Capstone_Project_2_EDA_Paisabazaar.ipynb)
 - Dataset: [data/dataset.csv](data/dataset.csv)
